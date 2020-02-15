@@ -13,7 +13,7 @@ In this option no Public IP is created. You need to access OPNsense using its in
 </a>
 
 ## 2) Two NICs on existing Virtual Network.
-This scenario is exact as the original one https://github.com/dmauser/opnazure but you can attach to existing Subnets. In that case you need at least two Subnets to represent Untrusted and Trusted.
+This scenario is exact as the original one https://github.com/dmauser/opnazure but you can attach to existing VNET and Subnets. In that case you need at least two Subnets to represent Untrusted and Trusted.
 On this template a NSG is not created, in case you need to access using public IP you need to add a Security Rule to allow 443 (HTTPS) manually.
 
 
